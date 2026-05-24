@@ -1,0 +1,127 @@
+.main-header {
+    background-color: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-img {
+    height: 32px;
+    width: auto;
+}
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #64748b;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-link:hover {
+    color: #0f172a;
+}
+
+/* User Profile & Dropdown */
+.user-profile-area {
+    position: relative;
+}
+
+.avatar-wrapper {
+    cursor: pointer;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.avatar-wrapper:active {
+    transform: scale(0.95);
+}
+
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    display: block;
+    object-fit: cover;
+}
+
+.profile-dropdown {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 12px);
+    width: 200px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.dropdown-header {
+    padding: 12px 16px;
+    background-color: #f8fafc;
+}
+
+.user-greeting {
+    font-weight: 700;
+    font-size: 0.875rem;
+    color: #1e293b;
+    margin: 0;
+}
+
+.dropdown-menu {
+    list-style: none;
+    padding: 4px 0;
+    margin: 0;
+}
+
+.dropdown-menu li a, 
+.btn-logout {
+    display: block;
+    width: 100%;
+    padding: 10px 16px;
+    text-align: left;
+    text-decoration: none;
+    color: #475569;
+    font-size: 0.875rem;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.dropdown-menu li a:hover, 
+.btn-logout:hover {
+    background-color: #f1f5f9;
+}
+
+.btn-logout {
+    color: #ef4444;
+    font-weight: 600;
+}
+
+.divider {
+    height: 1px;
+    background-color: #e2e8f0;
+    margin: 4px 0;
+}
+
+@media (max-width: 768px) {
+    .navbar-container { padding: 12px 16px; }
+    .user-avatar { width: 32px; height: 32px; }
+}

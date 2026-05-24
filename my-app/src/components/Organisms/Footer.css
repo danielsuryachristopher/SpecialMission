@@ -1,0 +1,99 @@
+.site-footer {
+    background-color: #ffffff;
+    padding: 60px 0 40px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* Brand Styles */
+.footer-brand {
+    flex: 1 1 300px;
+}
+
+.footer-logo {
+    height: 32px;
+    margin-bottom: 20px;
+}
+
+.brand-tagline {
+    color: #4b5563;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.brand-address {
+    color: #6b7280;
+    font-style: normal;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Navigation Styles */
+.footer-nav {
+    flex: 2 1 600px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 30px;
+}
+
+.nav-title {
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 20px;
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+}
+
+.nav-list li {
+    margin-bottom: 12px;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: #4b5563;
+    transition: color 0.2s;
+}
+
+.nav-list a:hover {
+    color: #ef4444; /* Warna merah brand */
+    text-decoration: underline;
+}
+
+/* Social Links */
+.social-links {
+    display: flex;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    color: #9ca3af;
+    font-size: 1.25rem;
+    transition: transform 0.2s, color 0.2s;
+}
+
+.social-links a:hover {
+    color: #111827;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 1024px) {
+    .footer-content {
+        flex-direction: column;
+    }
+}

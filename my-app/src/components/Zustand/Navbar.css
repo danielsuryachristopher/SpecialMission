@@ -1,0 +1,41 @@
+
+*{
+    
+}
+
+
+.judul{
+    color:darkgreen;
+    font-size:54px;
+    margin:0px;
+}
+
+.buttonColor{
+    
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+
+    padding: 0px;
+
+
+}
+.count{
+    color:darkblue;
+    font-size: 25px;
+    /* flex: 1; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding: 0px; */
+    
+    flex-direction: column;
+}
+
+.buttonCount{
+    margin:2px;
+    padding:2px
+}
+
+

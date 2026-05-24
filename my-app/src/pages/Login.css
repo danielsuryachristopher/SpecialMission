@@ -1,0 +1,172 @@
+/* Login.css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+.login-page-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    background-image: url('../assets/images/Background-login.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+}
+
+.login {
+    background-color: white;
+    padding: 20px 40px;
+    border-radius: 8px;
+    border: 2px solid black;
+    width: 100%;
+    height: 617px;
+    max-width: 510px; /*510px + padding 40px kanan kiri = 590 px */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.login p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Mengatur Label di atas Input */
+.input-field-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+.wajib-diisi {
+    color: red;
+    margin-left: 4px;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    height: 45px; /* Menyamakan tinggi */
+}
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    user-select: none;
+}
+
+.lupa-password {
+    text-align: right;
+    margin: -10px 0 25px;
+}
+
+.lupa-password button {
+    background: none;
+    border: none;
+    color: #666;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* --- Buttons --- */
+.posisi-button {
+    display: flex;
+    flex-direction: column;
+}
+
+button.masuk {
+    width: 100%;
+    height: 45px;
+    background-color: #3ec300;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button.daftar {
+    width: 100%;
+    height: 45px;
+    background-color: #E2FCD9;
+    color: #3ec300;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.atau {
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+    margin: 10px 0;
+}
+
+.sign-in-google {
+    cursor: pointer;
+    width: 100%;
+    height: 47px; /* Sesuai kode asli kamu */
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-weight: 500;
+}
+
+.sign-in-google img {
+    width: 20px;
+}
+
+/* --- Media Query untuk HP --- */
+@media (max-width: 480px) {
+    .login {
+        background-color: white;
+        padding: 20px;
+        border: none;
+        box-shadow: none;
+        max-width: 100%;
+    }
+}
